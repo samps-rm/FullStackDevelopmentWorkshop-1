@@ -1,0 +1,69 @@
+body {
+	margin: 0;
+	background-color: #CFEBFF;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	color: #333;
+}
+
+h1 {
+	color: royalblue;
+	text-align: center;
+	margin: 15px 0;
+}
+
+#ul {
+	list-style: none;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4rem;
+	justify-content: center;
+	background-color: whitesmoke;
+	padding: 15px;
+	margin: 0; /* Removes the extra gap below the navbar */
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+a {
+	text-decoration: none;
+	color: #333;
+	font-weight: 600;
+	transition: color 0.2s;
+}
+
+a:hover {
+	color: royalblue;
+}
+
+.course-section {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 40px;
+	margin: 25px 50px;       
+	padding: 25px 30px;
+	background-color: #ffffff;
+	border-radius: 15px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.text-box {
+	flex: 1;
+}
+
+h3 {
+	color: forestgreen;
+	margin-top: 0;          
+	font-size: 1.4rem;
+}
+
+p {
+	line-height: 1.6;
+	margin-bottom: 0;
+}
+
+.course-img {
+	width: 42%;
+	max-width: 450px;
+	border-radius: 12px;
+	object-fit: cover;
+}
