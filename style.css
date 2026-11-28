@@ -1,69 +1,236 @@
+
+/* General Styling */
 body {
-	margin: 0;
-	background-color: #CFEBFF;
-	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-	color: #333;
+    margin: 0;
+    background-color: #CFEBFF;
+    color: #333;
 }
 
-h1 {
-	color: royalblue;
-	text-align: center;
-	margin: 15px 0;
+/* Header */
+header h1 {
+    color: royalblue;
+    text-align: center;
+    margin: 15px 0;
 }
 
+/* Navigation Bar */
 #ul {
-	list-style: none;
-	display: flex;
-	flex-wrap: wrap;
-	gap: 4rem;
-	justify-content: center;
-	background-color: whitesmoke;
-	padding: 15px;
-	margin: 0; /* Removes the extra gap below the navbar */
-	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4rem;
+    justify-content: center;
+    align-items: center;
+    background-color: whitesmoke;
+    padding: 15px;
+    margin: 0;
 }
 
 a {
-	text-decoration: none;
-	color: #333;
-	font-weight: 600;
-	transition: color 0.2s;
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
 }
 
 a:hover {
-	color: royalblue;
+    color: royalblue;
 }
 
+/* Main Layout - CSS Grid */
+.main-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 25px;
+    margin: 25px 50px;
+    align-items: start;
+}
+
+/* Course Sections */
 .course-section {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: 40px;
-	margin: 25px 50px;       
-	padding: 25px 30px;
-	background-color: #ffffff;
-	border-radius: 15px;
-	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 25px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
 }
 
 .text-box {
-	flex: 1;
+    flex: 1;
 }
 
 h3 {
-	color: forestgreen;
-	margin-top: 0;          
-	font-size: 1.4rem;
+    color: forestgreen;
+    margin-top: 0;
+    font-size: 1.4rem;
 }
 
 p {
-	line-height: 1.6;
-	margin-bottom: 0;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* Course Images */
+.course-section figure {
+    width: 30%;
+    max-width: 280px;
+    margin: 0;
 }
 
 .course-img {
-	width: 42%;
-	max-width: 450px;
-	border-radius: 12px;
-	object-fit: cover;
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+}
+
+figcaption {
+    text-align: center;
+    font-size: 0.85rem;
+    margin-top: 8px;
+    color: #666;
+}
+
+/* Explore Course Button */
+.course-btn {
+    display: inline-block;
+    background-color: royalblue;
+    color: white;
+    padding: 12px 22px;
+    margin-top: 25px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.course-btn:hover {
+    background-color: darkblue;
+    color: white;
+}
+
+/* Sidebar */
+aside {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+aside h2 {
+    color: royalblue;
+    font-size: 1.3rem;
+}
+
+aside ul {
+    padding-left: 20px;
+}
+
+aside li {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+/* Learning Resources */
+.resources-section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.resources-section h2 {
+    color: forestgreen;
+}
+
+/* CSS Grid for Resource Cards */
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.resource-grid article {
+    background-color: #f4f8ff;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.resource-grid video {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.resource-grid audio {
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: royalblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Tablet Responsive Design */
+@media (max-width: 900px) {
+
+    .main-layout {
+        grid-template-columns: 1fr;
+        margin: 25px;
+    }
+
+    aside {
+        margin-bottom: 10px;
+    }
+
+    #ul {
+        gap: 2rem;
+    }
+
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 1.7rem;
+    }
+
+    #ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .main-layout {
+        margin: 15px;
+    }
+
+    .course-section {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .course-section figure {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .course-img {
+        width: 100%;
+    }
+
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .course-btn {
+        margin-top: 20px;
+    }
+
 }
