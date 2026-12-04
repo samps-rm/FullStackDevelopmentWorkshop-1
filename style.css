@@ -269,3 +269,60 @@ footer p {
         margin-top: 18px;
     }
 }
+
+.course-overview {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 25px 0;
+}
+
+.course-overview h2 {
+    margin-bottom: 20px;
+}
+
+.course-summary-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.course-summary-list li {
+    background: #e1f3fd;
+    border-left: 4px solid #4b70e2;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.total-study-time {
+    background: #d0edfc;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-top: 22px;
+    font-weight: bold;
+    color: #24528c;
+}
+#beginner-courses {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 50px;
+    box-sizing: border-box;
+}
+#beginner-courses .course-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#beginner-courses .course-section {
+    background-color: #d0edfc;
+    border: 1px solid #b5def3;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 0;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+}
+
