@@ -73,7 +73,6 @@ p {
 
 .course-section figure {
     width: 230px;
-    flex-shrink: 0;
     margin: 0;
 }
 
@@ -114,7 +113,7 @@ figcaption {
 
 aside {
     background-color: white;
-    padding: 20px;
+    padding: 30px;
     border-radius: 15px;
 }
 
