@@ -38,21 +38,38 @@ $featuredCourses = [
 
 ];
 
-$beginnerCourses = array_filter(
-    $featuredCourses,
-    fn($course) => $course["category"]["Level"] === "Beginner"
-);
+function formatDuration($weeks) {
+    return $weeks . " weeks";
+}
 
-$courseSummaries = array_map(
-    fn($course) => $course["title"] . " (" . $course["category"]["Length"] . ")",
-    $featuredCourses
-);
+function getCoursesByLevel($courses, $level) {
+    return array_filter(
+        $courses,
+        fn($course) => $course["category"]["Level"] === $level
+    );
+}
 
-$totalWeeks = array_reduce(
-    $featuredCourses,
-    fn($total, $course) => $total + (int) $course["category"]["Length"],
-    0
-);
+function getCourseSummaries($courses) {
+    return array_map(
+        fn($course) => $course["title"] . " (" . formatDuration((int) $course["category"]["Length"]) . ")",
+        $courses
+    );
+}
+
+function getTotalWeeks($courses) {
+    return array_reduce(
+        $courses,
+        fn($total, $course) => $total + (int) $course["category"]["Length"],
+        0
+    );
+}
+
+
+$beginnerCourses = getCoursesByLevel($featuredCourses, "Beginner");
+
+$courseSummaries = getCourseSummaries($featuredCourses);
+
+$totalWeeks = getTotalWeeks($featuredCourses);
 
 ?>
 
@@ -199,6 +216,7 @@ $totalWeeks = array_reduce(
                             <div class="course-details">
                                 <?= htmlspecialchars($course["category"]["Level"]) ?>
                                 |
+                                
                                 <?= htmlspecialchars($course["category"]["Length"]) ?>
                             </div>
 
