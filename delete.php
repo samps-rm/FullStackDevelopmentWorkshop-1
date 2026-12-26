@@ -1,5 +1,6 @@
 <?php
 require __DIR__ . '/connect.php';
+require 'auth_check.php';
 
 $id = filter_var($_GET['id'] ?? '', FILTER_VALIDATE_INT);
 if ($id === false || $id === null || $id < 1) {

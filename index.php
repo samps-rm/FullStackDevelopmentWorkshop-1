@@ -1,6 +1,7 @@
 <?php
 require_once "functions.php";
 require __DIR__ . '/connect.php';
+require 'session_config.php';
 
 $featuredCourses = [
     [
@@ -121,7 +122,9 @@ $levels = $levelStmt->fetchAll(PDO::FETCH_COLUMN);
                 <li><a href="#bookmarks">Bookmarks</a></li>
                 <li><a href="#tutors">Tutors</a></li>
                 <li><a href="#resources">Resources</a></li>
+                <li><a href="logout.php" class="logout-btn">Logout</a></li>
             </ul>
+            
         </nav>
 
     </header>
